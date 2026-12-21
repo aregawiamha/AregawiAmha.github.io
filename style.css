@@ -1,86 +1,120 @@
-/* Academic Portfolio & CV Styling */
+/* Colorful Academic & Public Health Theme */
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  color: #222;
-  background-color: #fafafa;
-  max-width: 850px;
+  color: #1e293b;
+  background-color: #f0f7f7; /* Soft mint-tinted background */
+  max-width: 880px;
   margin: 0 auto;
-  padding: 40px 20px;
+  padding: 30px 20px;
   line-height: 1.7;
 }
 
-/* Serif headings for an academic look */
-h1, h2, h3 {
-  font-family: "Georgia", "Times New Roman", serif;
-  color: #1b365d; /* Deep academic navy */
-  margin-top: 1.5em;
-  margin-bottom: 0.5em;
-}
-
-h1 {
-  font-size: 2.2em;
-  border-bottom: 1px solid #d0d7de;
-  padding-bottom: 10px;
-  margin-top: 0;
-}
-
-/* Navigation Tabs */
+/* Vibrant Gradient Navigation Bar */
 nav {
-  border-bottom: 2px solid #1b365d;
-  padding-bottom: 12px;
-  margin-bottom: 35px;
+  background: linear-gradient(135deg, #0f766e 0%, #0369a1 100%); /* Deep Teal to Ocean Blue */
+  padding: 14px 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
   display: flex;
-  gap: 15px;
+  flex-wrap: wrap;
+  gap: 12px;
+  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.2);
 }
 
 nav a {
   text-decoration: none;
-  color: #1b365d;
+  color: #ffffff;
   font-weight: 600;
-  padding: 6px 14px;
-  border-radius: 4px;
-  transition: background-color 0.2s, color 0.2s;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background-color 0.2s, transform 0.1s;
 }
 
 nav a:hover {
-  background-color: #1b365d;
-  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-1px);
+}
+
+/* White Card Container for Main Content */
+main {
+  background-color: #ffffff;
+  padding: 35px 40px;
+  border-radius: 12px;
+  border-top: 6px solid #f97316; /* Warm Coral/Orange top accent */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Colorful Academic Headings */
+h1, h2, h3 {
+  font-family: "Georgia", "Times New Roman", serif;
+  margin-top: 1.4em;
+  margin-bottom: 0.5em;
+}
+
+h1 {
+  color: #0f766e; /* Deep Teal */
+  font-size: 2.2em;
+  border-bottom: 2px solid #ccfbf1;
+  padding-bottom: 10px;
+  margin-top: 0;
+}
+
+h2 {
+  color: #0369a1; /* Rich Blue */
+}
+
+h3 {
+  color: #c2410c; /* Warm Terracotta/Coral */
+}
+
+/* Bullet Points with Colored Markers */
+li::marker {
+  color: #f97316;
+  font-weight: bold;
 }
 
 /* Links & Dividers */
 a {
-  color: #0b5394;
+  color: #0284c7;
+  font-weight: 500;
+}
+
+a:hover {
+  color: #ea580c;
 }
 
 hr {
   border: 0;
-  border-top: 1px solid #e1e4e8;
-  margin: 25px 0;
+  height: 2px;
+  background: linear-gradient(to right, #0f766e, #f97316, transparent);
+  margin: 28px 0;
 }
 
-/* Action Button (Download CV) */
+/* Vibrant Download Button */
 .btn {
   display: inline-block;
-  background-color: #1b365d;
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
   color: #ffffff !important;
   text-decoration: none;
-  padding: 8px 16px;
-  border-radius: 4px;
+  padding: 10px 20px;
+  border-radius: 6px;
   font-size: 0.95em;
   font-weight: 600;
   margin-bottom: 20px;
+  box-shadow: 0 3px 8px rgba(234, 88, 12, 0.25);
+  transition: transform 0.15s;
 }
 
 .btn:hover {
-  background-color: #12243f;
+  transform: translateY(-2px);
 }
 
 /* Embedded PDF Viewer */
 .pdf-container {
   width: 100%;
   height: 800px;
-  border: 1px solid #d0d7de;
-  border-radius: 4px;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
   overflow: hidden;
   background-color: #ffffff;
 }
