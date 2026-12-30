@@ -1,2 +1,2 @@
-# AregawiAmha.github.io
+# aregawiamha.github.io
 This is my GitHub Pages Site
