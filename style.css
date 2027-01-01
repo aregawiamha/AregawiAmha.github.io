@@ -1,4 +1,3 @@
-
 /* =========================================
    1. GLOBAL STYLES
 ========================================= */
@@ -27,7 +26,11 @@ body {
 ========================================= */
 
 nav {
-    background: linear-gradient(135deg, #0f766e 0%, #0369a1 100%);
+    background: linear-gradient(
+        135deg,
+        #0f766e 0%,
+        #0369a1 100%
+    );
 
     padding: 14px 20px;
     border-radius: 10px;
@@ -149,9 +152,13 @@ hr {
 .btn {
     display: inline-block;
 
-    background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
-    color: #ffffff !important;
+    background: linear-gradient(
+        135deg,
+        #f97316 0%,
+        #ea580c 100%
+    );
 
+    color: #ffffff !important;
     text-decoration: none;
 
     padding: 10px 20px;
@@ -195,7 +202,7 @@ hr {
 
 
 /* =========================================
-   8. HOMEPAGE PROFILE HEADER
+   8. PROFILE HEADER
 ========================================= */
 
 .profile-header {
@@ -274,7 +281,7 @@ hr {
 
 
 /* =========================================
-   10. SKILL BADGES
+   10. TECHNICAL SKILL BADGES
 ========================================= */
 
 .skill-badges {
@@ -288,27 +295,63 @@ hr {
 .skill-badges span {
     display: inline-block;
 
-    padding: 3px 10px;
+    padding: 4px 11px;
     border-radius: 15px;
 
     font-size: 13px;
     font-weight: 600;
 }
 
+/* Power BI */
+
 .skill-powerbi {
     background-color: #e2f3ed;
     color: #087f75;
 }
+
+/* Python */
 
 .skill-python {
     background-color: #e0f2fe;
     color: #0369a1;
 }
 
+/* SQL */
+
 .skill-sql {
     background-color: #dbeafe;
     color: #1d4ed8;
 }
+
+/* R */
+
+.skill-r {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+/* SAS */
+
+.skill-sas {
+    background-color: #fce7f3;
+    color: #be185d;
+}
+
+/* STATA */
+
+.skill-stata {
+    background-color: #e0e7ff;
+    color: #3730a3;
+}
+
+/* SPSS */
+
+.skill-spss {
+    background-color: #ffedd5;
+    color: #c2410c;
+}
+
+/* Microsoft Fabric */
 
 .skill-fabric {
     background-color: #ede9fe;
