@@ -143,3 +143,47 @@ hr {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
   flex-shrink: 0;
 }
+
+/* Homepage introduction */
+.introduction {
+    line-height: 1.8;
+    margin-top: 25px;
+}
+
+/* Homepage sections */
+.homepage-links {
+    margin-top: 35px;
+}
+
+.homepage-links h2 {
+    color: #087f75;
+}
+
+/* Homepage action buttons */
+.action-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #087f75;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #e67e22;
+    color: white;
+}
+
+.button:focus-visible {
+    outline: 3px solid #e67e22;
+    outline-offset: 3px;
+}
