@@ -1,3 +1,4 @@
+
 /* =========================================
    1. GLOBAL STYLES
 ========================================= */
@@ -281,7 +282,7 @@ hr {
 
 
 /* =========================================
-   10. TECHNICAL SKILL BADGES
+   10. TECHNICAL AND STATISTICAL SKILLS
 ========================================= */
 
 .skill-badges {
@@ -385,7 +386,7 @@ hr {
     background-color: #087f75;
     color: #ffffff !important;
 
-    padding: 11px 18px;
+    padding: 11px 12px;
     border-radius: 8px;
 
     text-decoration: none;
@@ -394,13 +395,25 @@ hr {
     transition: background-color 0.3s ease;
 }
 
+/* About Button */
+
+.about-button {
+    background-color: #0f766e;
+}
+
+/* Portfolio Button */
+
 .portfolio-button {
     background-color: #087f75;
 }
 
+/* CV Button */
+
 .cv-button {
     background-color: #08749a;
 }
+
+/* Button Hover */
 
 .button:hover {
     background-color: #e67e22;
@@ -447,7 +460,7 @@ hr {
     }
 
     .profile-info h1 {
-        font-size: 1.2em;
+        font-size: 1.15em;
     }
 
     .profile-info h2 {
@@ -486,6 +499,10 @@ hr {
     .profile-pic {
         width: 65px;
         height: 65px;
+    }
+
+    .profile-info h1 {
+        font-size: 1.05em;
     }
 
     .profile-info h2 {
