@@ -1,189 +1,457 @@
-/* Colorful Academic & Public Health Theme */
+
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  color: #1e293b;
-  background-color: #f0f7f7; /* Soft mint-tinted background */
-  max-width: 880px;
-  margin: 0 auto;
-  padding: 30px 20px;
-  line-height: 1.7;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Helvetica, Arial, sans-serif;
+
+    color: #1e293b;
+    background-color: #f0f7f7;
+
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 30px 20px;
+
+    line-height: 1.7;
 }
 
-/* Vibrant Gradient Navigation Bar */
+
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
+
 nav {
-  background: linear-gradient(135deg, #0f766e 0%, #0369a1 100%); /* Deep Teal to Ocean Blue */
-  padding: 14px 20px;
-  border-radius: 10px;
-  margin-bottom: 30px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.2);
-}
+    background: linear-gradient(135deg, #0f766e 0%, #0369a1 100%);
 
-nav a {
-  text-decoration: none;
-  color: #ffffff;
-  font-weight: 600;
-  padding: 8px 16px;
-  border-radius: 6px;
-  transition: background-color 0.2s, transform 0.1s;
-}
+    padding: 14px 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
 
-nav a:hover {
-  background-color: rgba(255, 255, 255, 0.2);
-  transform: translateY(-1px);
-}
-
-/* White Card Container for Main Content */
-main {
-  background-color: #ffffff;
-  padding: 35px 40px;
-  border-radius: 12px;
-  border-top: 6px solid #f97316; /* Warm Coral/Orange top accent */
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-}
-
-/* Colorful Academic Headings */
-h1, h2, h3 {
-  font-family: "Georgia", "Times New Roman", serif;
-  margin-top: 1.4em;
-  margin-bottom: 0.5em;
-}
-
-h1 {
-  color: #0f766e; /* Deep Teal */
-  font-size: 2.2em;
-  border-bottom: 2px solid #ccfbf1;
-  padding-bottom: 10px;
-  margin-top: 0;
-}
-
-h2 {
-  color: #0369a1; /* Rich Blue */
-}
-
-h3 {
-  color: #c2410c; /* Warm Terracotta/Coral */
-}
-
-/* Bullet Points with Colored Markers */
-li::marker {
-  color: #f97316;
-  font-weight: bold;
-}
-
-/* Links & Dividers */
-a {
-  color: #0284c7;
-  font-weight: 500;
-}
-
-a:hover {
-  color: #ea580c;
-}
-
-hr {
-  border: 0;
-  height: 2px;
-  background: linear-gradient(to right, #0f766e, #f97316, transparent);
-  margin: 28px 0;
-}
-
-/* Vibrant Download Button */
-.btn {
-  display: inline-block;
-  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
-  color: #ffffff !important;
-  text-decoration: none;
-  padding: 10px 20px;
-  border-radius: 6px;
-  font-size: 0.95em;
-  font-weight: 600;
-  margin-bottom: 20px;
-  box-shadow: 0 3px 8px rgba(234, 88, 12, 0.25);
-  transition: transform 0.15s;
-}
-
-.btn:hover {
-  transform: translateY(-2px);
-}
-
-/* Embedded PDF Viewer */
-.pdf-container {
-  width: 100%;
-  height: 800px;
-  border: 2px solid #cbd5e1;
-  border-radius: 8px;
-  overflow: hidden;
-  background-color: #ffffff;
-}
-
-.pdf-container iframe {
-  width: 100%;
-  height: 100%;
-  border: none;
-}
-/* Profile Photo & Intro Layout */
-.profile-header {
-  display: flex;
-  align-items: center;
-  gap: 28px;
-  margin-bottom: 20px;
-}
-
-.profile-pic {
-  width: 155px;
-  height: 155px;
-  border-radius: 50%;
-  object-fit: cover;
-  object-position: center 20%; /* Shifts focus slightly upward toward your face */
-  transform: rotate(360deg);    /* Rotates the sideways image upright */
-  border: 4px solid #0f766e;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-  flex-shrink: 0;
-}
-
-/* Homepage introduction */
-.introduction {
-    line-height: 1.8;
-    margin-top: 25px;
-}
-
-/* Homepage sections */
-.homepage-links {
-    margin-top: 35px;
-}
-
-.homepage-links h2 {
-    color: #087f75;
-}
-
-/* Homepage action buttons */
-.action-links {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
+
+    box-shadow: 0 4px 12px rgba(15, 118, 110, 0.2);
+}
+
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 6px;
+
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+nav a:hover {
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   3. MAIN CONTENT CARD
+========================================= */
+
+main {
+    background-color: #ffffff;
+
+    padding: 30px;
+    border-radius: 12px;
+
+    border-top: 6px solid #f97316;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =========================================
+   4. GENERAL HEADINGS
+========================================= */
+
+h1,
+h2,
+h3 {
+    font-family: "Georgia", "Times New Roman", serif;
+    margin-top: 1.4em;
+    margin-bottom: 0.5em;
+}
+
+h1 {
+    color: #0f766e;
+    font-size: 2.2em;
+
+    border-bottom: 2px solid #ccfbf1;
+    padding-bottom: 10px;
+
+    margin-top: 0;
+}
+
+h2 {
+    color: #0369a1;
+}
+
+h3 {
+    color: #c2410c;
+}
+
+
+/* =========================================
+   5. GENERAL LINKS AND LISTS
+========================================= */
+
+a {
+    color: #0284c7;
+    font-weight: 500;
+}
+
+a:hover {
+    color: #ea580c;
+}
+
+li::marker {
+    color: #f97316;
+    font-weight: bold;
+}
+
+hr {
+    border: 0;
+    height: 2px;
+
+    background: linear-gradient(
+        to right,
+        #0f766e,
+        #f97316,
+        transparent
+    );
+
+    margin: 28px 0;
+}
+
+
+/* =========================================
+   6. DOWNLOAD BUTTON
+========================================= */
+
+.btn {
+    display: inline-block;
+
+    background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+    color: #ffffff !important;
+
+    text-decoration: none;
+
+    padding: 10px 20px;
+    border-radius: 6px;
+
+    font-size: 0.95em;
+    font-weight: 600;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0 3px 8px rgba(234, 88, 12, 0.25);
+
+    transition: transform 0.15s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   7. EMBEDDED PDF VIEWER
+========================================= */
+
+.pdf-container {
+    width: 100%;
+    height: 800px;
+
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.pdf-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+/* =========================================
+   8. HOMEPAGE PROFILE HEADER
+========================================= */
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    margin-bottom: 20px;
+}
+
+.profile-pic {
+    width: 92px;
+    height: 92px;
+
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 20%;
+
+    border: 3px solid #0f766e;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+    flex-shrink: 0;
+}
+
+.profile-info {
+    min-width: 0;
+}
+
+.profile-info h1 {
+    color: #0f766e;
+
+    font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+
+    font-size: 1.35em;
+    font-weight: 700;
+
+    border-bottom: none;
+    padding-bottom: 0;
+
+    margin: 0 0 3px;
+}
+
+.profile-info h2 {
+    color: #1e293b;
+
+    font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+
+    font-size: 1em;
+    font-weight: 650;
+
+    margin: 0 0 3px;
+}
+
+.professional-tagline {
+    color: #64748b;
+    font-size: 0.9em;
+    margin: 0;
+}
+
+
+/* =========================================
+   9. HOMEPAGE INTRODUCTION
+========================================= */
+
+.introduction {
+    line-height: 1.8;
     margin-top: 20px;
+}
+
+.introduction p {
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   10. SKILL BADGES
+========================================= */
+
+.skill-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-top: 12px;
+}
+
+.skill-badges span {
+    display: inline-block;
+
+    padding: 3px 10px;
+    border-radius: 15px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.skill-powerbi {
+    background-color: #e2f3ed;
+    color: #087f75;
+}
+
+.skill-python {
+    background-color: #e0f2fe;
+    color: #0369a1;
+}
+
+.skill-sql {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.skill-fabric {
+    background-color: #ede9fe;
+    color: #6d28d9;
+}
+
+
+/* =========================================
+   11. HOMEPAGE ACTION BUTTONS
+========================================= */
+
+.homepage-links {
+    margin-top: 15px;
+}
+
+.action-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-top: 15px;
 }
 
 .button {
     display: inline-block;
+    flex: 1;
+    min-width: 150px;
+
+    text-align: center;
+
     background-color: #087f75;
-    color: white;
+    color: #ffffff !important;
+
     padding: 11px 18px;
-    border-radius: 5px;
+    border-radius: 8px;
+
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 700;
+
     transition: background-color 0.3s ease;
+}
+
+.portfolio-button {
+    background-color: #087f75;
+}
+
+.cv-button {
+    background-color: #08749a;
 }
 
 .button:hover {
     background-color: #e67e22;
-    color: white;
+    color: #ffffff !important;
 }
 
 .button:focus-visible {
     outline: 3px solid #e67e22;
     outline-offset: 3px;
 }
+
+
+/* =========================================
+   12. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    nav {
+        padding: 10px;
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 0.9em;
+    }
+
+    main {
+        padding: 22px 18px;
+    }
+
+    .profile-header {
+        gap: 12px;
+    }
+
+    .profile-pic {
+        width: 75px;
+        height: 75px;
+    }
+
+    .profile-info h1 {
+        font-size: 1.2em;
+    }
+
+    .profile-info h2 {
+        font-size: 0.9em;
+    }
+
+    .professional-tagline {
+        font-size: 0.78em;
+    }
+
+    .action-links {
+        flex-direction: column;
+    }
+
+    .button {
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .pdf-container {
+        height: 550px;
+    }
+}
+
+
+/* =========================================
+   13. SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .profile-header {
+        align-items: flex-start;
+    }
+
+    .profile-pic {
+        width: 65px;
+        height: 65px;
+    }
+
+    .profile-info h2 {
+        font-size: 0.82em;
+    }
+
+    .professional-tagline {
+        font-size: 0.72em;
+    }
+
+}
+
